@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "676744784753",
+    "project_id": "quizmobile-a807d",
+    "storage_bucket": "quizmobile-a807d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676744784753:android:d807082db346d27f69e4d0",
+        "android_client_info": {
+          "package_name": "com.example.culture_quiz_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "676744784753-rvqg0phnbi1mo4684bb8fgj6r8v7rafl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjquyZi7xpkWCRs2k84dqWGsMmkB5HTTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "676744784753-rvqg0phnbi1mo4684bb8fgj6r8v7rafl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676744784753:android:c2a3d2609e370bb569e4d0",
+        "android_client_info": {
+          "package_name": "com.example.plantcare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "676744784753-k813486eg8s1jild6lfj40lh1s5kf2bt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.plantcare",
+            "certificate_hash": "71cd0dfd70fdf19b4dca687aa38f5561be7dc168"
+          }
+        },
+        {
+          "client_id": "676744784753-rvqg0phnbi1mo4684bb8fgj6r8v7rafl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjquyZi7xpkWCRs2k84dqWGsMmkB5HTTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "676744784753-rvqg0phnbi1mo4684bb8fgj6r8v7rafl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
