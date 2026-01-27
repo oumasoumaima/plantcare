@@ -27,13 +27,15 @@ PlantCare is your smart companion for keeping your plants healthy and thriving. 
 
 Découvrez l'expérience utilisateur fluide et les animations de PlantCare en action :
 
+
+https://github.com/user-attachments/assets/57b9e58a-5742-43a3-9fa7-6c8bd2b5db8e
+
+
 <!-- 
 POUR AJOUTER VOTRE VIDÉO :
 1. Si vous êtes sur GitHub : Cliquez sur le crayon pour modifier ce fichier, puis glissez-déposez votre fichier .mp4 ici.
 2. Si c'est une vidéo YouTube : Utilisez le format [![Titre](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 -->
-
-[Insérez votre vidéo ou GIF ici]
 
 ## 🚀 Getting Started
 
